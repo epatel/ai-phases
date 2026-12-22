@@ -81,11 +81,13 @@ My bet is that a well-structured project gives an agent less room to make mistak
 
 ## Phase 5: Safe enough for stakeholders to drive
 
-![The repository is fenced in on every side. The stakeholder asks “Dark mode, please.” and their AI's change must pass a checks gate (tests, hooks, review) before it reaches the features layer. The developer's AI does upkeep on the foundation of context, guardrails, tests and skills that keeps it safe.](images/concept-2/phase-5.jpg)
+![The repository is fenced in on every side. The stakeholder asks “Dark mode, please.” and the AI's change must pass a checks gate (tests, hooks, review) before it reaches the features layer. The developer's AI does upkeep on the foundation of context, guardrails, tests and skills that keeps it safe.](images/concept-2/phase-5.jpg)
 
-This is the phase where the developer would stop adding features, and the one that takes the most nerve. It's the furthest out, so this is my guess at what it takes. It only works once the project is **fully set up and safe**, and you've seen that setup hold: the context is complete, the rules are enforced by hooks and permissions, and every change passes the tests and quality checks from the earlier phases on its way in. If a project is guarded that well, **the people who want features could drive them directly**. A stakeholder would work with their own AI session against the same project, inside the same guardrails, and features would come out the other end.
+This is the phase where the developer would stop adding features, and the one that takes the most nerve. It's the furthest out, so this is my guess at what it takes. It only works once the project is **fully set up and safe**, and you've seen that setup hold: the context is complete, the rules are enforced by hooks and permissions, and every change passes the tests and quality checks from the earlier phases on its way in. If a project is guarded that well, **the people who want features could drive them directly**. A stakeholder would write what they want in their own words, inside the same guardrails, and features would come out the other end.
 
 Review is the part I'd expect to have to scale. If the developer read every stakeholder change, they would simply become the bottleneck again, one pull request at a time. What I'd try is a second AI that reviews each change against the project's rules, alongside the tests and hooks, with a human stepping in only when the reviewer or a check flags something.
+
+The merge is the other part that would have to scale. If every stakeholder had their own session, all their changes would meet at the merge, and a stakeholder can't be expected to sort out a conflict. So maybe the merge should move to before the agent. Everyone would write their prompts in the same place, and an agent would evaluate them, put them in order and do them one at a time, with subagents working on the parts. I call it [The Agent Frontend](https://memention.com/blog/2026/12/22/The-agent-frontend.html). Somebody would still have to own the priorities, because an agent can't settle what two people want differently.
 
 The developer doesn't disappear in this picture. They move to the other lane, from building features to looking after the system, with their AI pointed at the **AI layer and the project's health**:
 
@@ -114,6 +116,8 @@ A quick way to place a project:
 You don't have to rush, and different parts of a codebase can sit at different stages. If you're in phase 2, you're in good company: that's where most teams are. Writing your context down is a step almost any team can take today, and each step makes the next one possible. I'd expect stakeholder-driven work to hold up only on top of the context and guardrails that come before it.
 
 None of this is free. Each step costs setup time and ongoing upkeep: context goes stale, hooks need tuning, and agents spend tokens reading it all. The last phase also widens who can trigger changes, so the guardrails would have to be treated like security controls, not conventions. That's a good reason to take the phases one at a time.
+
+It sounds like a lot of setup, and it is. But the agents can help with that too. They can write the first version of the context, the hooks and the tests, and you review it. So the tools that make this setup necessary also make it cheaper to do.
 
 ## Getting started
 

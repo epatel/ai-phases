@@ -73,6 +73,7 @@ Publish the post (GitHub Pages) with text and illustrations that agree, so a rea
 - 2026-11-07 — Published on GitHub Pages from `main` of the public repo `epatel/ai-phases`; a workflow runs `make site` and deploys only the page and the five illustrations. Post date set to 2026-11-07.
 
 - 2026-11-07 — The post uses JPGs (author's choice over WebP), made by `make jpg` from the PNG masters, which stay in the repo for edits and uploads.
+- 2026-12-22 — Phase 5 no longer gives each stakeholder their own AI session: prompts are collected before the agent, which orders them and does them one at a time (links to "The Agent Frontend" on memention.com). Still five phases; the phase 5 illustration is kept, since it shows one request going through the checks.
 
 ## Current state / handoff
 
